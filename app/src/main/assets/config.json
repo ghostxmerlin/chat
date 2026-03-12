@@ -1,0 +1,9 @@
+{
+  "base_url": "https://aihubmix.com/v1",
+  "api_key": "sk-clXLAj3otZ1M01zrA1C7C6757f9745A4Bd8333D3E705474c",
+  "access_token": "f3e6c496aaf141f3909962554eb0849d",
+  "model": "gpt-5.2",
+  "single_main_chat": false,
+  "user_name": "User",
+  "agent_name": "Agent"
+}
